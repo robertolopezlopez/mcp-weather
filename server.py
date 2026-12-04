@@ -24,7 +24,7 @@ WMO_CODES = {
 async def _search(place: str) -> dict:
     name = place.strip()
     if not name:
-        raise ToolError("name is required")
+        raise ToolError("place is required")
 
     try:
         async with httpx.AsyncClient(timeout=10) as c:
@@ -45,14 +45,10 @@ async def _search(place: str) -> dict:
 
 @mcp.tool()
 async def geocode_search(name: str) -> dict:
-    return _search(name)
+    return await _search(name)
 
 @mcp.tool()
 async def get_weather(city:str) -> dict:
-    city = city.strip()
-    if not city:
-        raise ToolError("city is required")
-
     place = await _search(city)
     params = {
         "latitude": place["latitude"],
