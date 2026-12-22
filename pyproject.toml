@@ -4,3 +4,8 @@ version = "0.1.0"
 description = "Minimal Open-Meteo weather MCP server"
 requires-python = ">=3.10"
 dependencies = ["mcp>=2.3", "httpx"]
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+]
