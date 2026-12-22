@@ -98,6 +98,22 @@ Verify with `codex mcp list`.
   }
 }
 ```
+## Running tests
+
+```sh
+$ uv run pytest -qv
+================================== test session starts ===================================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/roberto/workspace/mcp-weather
+configfile: pyproject.toml
+plugins: anyio-4.16.0, platformdirs-4.16.0
+collected 1 item
+
+server_test.py .                                                                   [100%]
+
+=================================== 1 passed in 1.66s ====================================
+$
+```
 
 ## Notes
 
