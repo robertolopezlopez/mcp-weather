@@ -1,5 +1,7 @@
 # mcp-weather
 
+[![CI](https://github.com/robertolopezlopez/mcp-weather/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/robertolopezlopez/mcp-weather/actions/workflows/ci.yml)
+
 Open-Meteo weather MCP server.
 
 Tools:
